@@ -12,3 +12,6 @@ data/raw/
 
 # Python cache
 __pycache__/
+
+# GSS extraction artifacts
+data/result/
