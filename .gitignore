@@ -1,0 +1,14 @@
+# Raw data (not redistributable)
+data/raw/
+
+# Codebooks / PDFs
+*.pdf
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+# Python cache
+__pycache__/
