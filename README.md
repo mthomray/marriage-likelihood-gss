@@ -11,7 +11,7 @@ The project is exploratory in nature and does not make causal claims. All findin
 ## Data Source
 The analysis uses data from the **General Social Survey (GSS)**, a nationally representative survey of adults in the United States conducted by NORC at the University of Chicago.
 
-- Dataset: GSS Cumulative File (1972–2024)
+- Dataset: GSS Cumulative File (2000–2022)
 - Documentation: https://gss.norc.org/content/dam/gss/get-documentation/pdf/codebook/GSS%202024%20Codebook%20R2.pdf
 
 Raw data and official codebooks are not included in this repo.
@@ -29,7 +29,7 @@ The analysis addresses the following questions:
 
 ## Methodology
 - Reserved GSS codes for non-substantive responses were treated as missing values.
-- Categorical variables (e.g., sex, race, religion, employment status) were mapped using official GSS definitions.
+- Categorical variables (sex, race, religion, employment status) were mapped using official GSS definitions.
 - Continuous variables such as age, education, and income were grouped into analytically meaningful categories for interpretability.
 - Missing data were handled on a variable-by-variable basis rather than through global exclusion.
 
@@ -48,15 +48,14 @@ All analysis is correlational and descriptive.
 ---
 
 ## Repo Structure
-marriage-likelihood-gss/
-├── notebooks/
-│ ├── 01_data_cleaning.ipynb
-│ └── 02_exploratory_analysis.ipynb
-├── data/
-│ ├── raw/ # (not committed)
-│ └── processed/
-│ └── gss_cleaned.csv
-└── README.md
+- `notebooks/`
+  - `01_data_cleaning.ipynb` – data preparation and variable construction
+  - `02_exploratory_analysis.ipynb` – exploratory analysis and visualizations
+- `data/processed/`
+  - `gss_cleaned.csv` – cleaned, analysis-ready dataset
+- `html/`
+  - `02_exploratory_analysis.html` – rendered version of the analysis for easy viewing
+
 
 
 ---
